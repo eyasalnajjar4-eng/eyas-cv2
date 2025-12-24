@@ -1,0 +1,91 @@
+/* ====== إعدادات عامة لكل العناصر ====== */
+* {
+  box-sizing: border-box; /* يجعل حساب العرض أسهل */
+}
+
+/* ====== تنسيق جسم الصفحة ====== */
+body {
+  margin: 0; /* إزالة الفراغ الافتراضي */
+  font-family: Arial, sans-serif; /* خط بسيط وواضح */
+  background: #f5f7fa; /* لون خلفية فاتح */
+  color: #1f2937; /* لون النص */
+}
+
+/* ====== القسم العلوي (Hero) ====== */
+.hero {
+  text-align: center; /* توسيط النص */
+  padding: 70px 20px; /* مسافة داخلية */
+  background: #0f172a; /* أزرق داكن */
+  color: white; /* لون النص أبيض */
+}
+
+/* عنوان الاسم */
+.hero h1 {
+  margin: 0;
+  font-size: 42px;
+  letter-spacing: 2px; /* تباعد بين الحروف */
+}
+
+/* المسمى */
+.hero p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* زر تحميل الـ CV */
+.cv-btn {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 10px 22px;
+  background: #e5e7eb;
+  color: #0f172a;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* ====== المحتوى الرئيسي ====== */
+main {
+  max-width: 920px; /* عرض مناسب للقراءة */
+  margin: auto; /* توسيط */
+  padding: 40px 20px;
+}
+
+/* ====== الكروت ====== */
+.card {
+  background: white; /* خلفية الكرت */
+  padding: 28px; /* مسافة داخلية */
+  margin-bottom: 26px; /* مسافة بين الكروت */
+  border-radius: 14px; /* حواف دائرية */
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08); /* ظل خفيف */
+}
+
+/* عنوان كل كرت */
+.card h2 {
+  margin-top: 0;
+  color: #0f172a;
+}
+
+/* القوائم */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+/* الروابط */
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+/* تحسين مظهر روابط التواصل */
+.card p {
+  line-height: 1.8;
+}
+
+.card a {
+  font-weight: 500;
+}
